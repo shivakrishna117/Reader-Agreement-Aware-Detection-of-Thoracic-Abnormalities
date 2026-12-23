@@ -1,0 +1,33 @@
+{
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "wbf_s42": {
+  "imgsz": 1024,
+  "params_M": 20.06,
+  "ms_preprocess": 2.21827050052525,
+  "ms_inference": 14.872416499565588,
+  "ms_postprocess": 1.5350234997458756,
+  "ms_total": 18.625710499836714,
+  "test_mAP50": 0.35411443556406774,
+  "test_AP_small": 0.046045234463342605
+ },
+ "wbf640_s42": {
+  "imgsz": 640,
+  "params_M": 20.06,
+  "ms_preprocess": 2.92022649977298,
+  "ms_inference": 14.114005999217625,
+  "ms_postprocess": 1.7237020000902703,
+  "ms_total": 18.757934499080875,
+  "test_mAP50": 0.3419640482174986,
+  "test_AP_small": 0.03646664511580375
+ },
+ "wbf_p2_b6_s42": {
+  "imgsz": 1024,
+  "params_M": 20.56,
+  "ms_preprocess": 2.504637999809347,
+  "ms_inference": 21.68762050110672,
+  "ms_postprocess": 1.6909180008951807,
+  "ms_total": 25.88317650181125,
+  "test_mAP50": 0.3178528957174256,
+  "test_AP_small": 0.06395098870616597
+ }
+}

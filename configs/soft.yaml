@@ -1,0 +1,34 @@
+# Ablation step 2: WBF consensus boxes + reader-agreement soft targets (src/soft.py).
+variant: wbf
+soft_labels:
+  gamma: 1.0                 # target weight = agreement**gamma (1/3, 2/3, 1)
+model: yolo11m.pt            # COCO-pretrained
+val_workers: 2               # cap for validation loader (Ultralytics default is 2x workers → RAM exhaustion)
+train_args:
+  imgsz: 1024                # nodules: 42% of boxes < 32^2 px at 1024; lower res loses them
+  epochs: 40
+  batch: 8
+  optimizer: AdamW
+  lr0: 0.001
+  lrf: 0.01                  # final LR = lr0 * lrf
+  cos_lr: true
+  warmup_epochs: 3
+  weight_decay: 0.0005
+  # Augmentation (grayscale radiographs, fixed orientation)
+  hsv_h: 0.0
+  hsv_s: 0.0
+  hsv_v: 0.3                 # exposure variation
+  degrees: 0.0
+  translate: 0.1
+  scale: 0.5
+  fliplr: 0.5
+  flipud: 0.0                # never upside-down in PA films
+  mosaic: 1.0
+  close_mosaic: 10           # last 10 epochs without mosaic
+  mixup: 0.0
+  patience: 15
+  workers: 6                 # 4 workers + PNG decode: GPU idle; 12 workers: out of RAM (~650 MB/worker on Windows)
+  amp: true
+  deterministic: true
+  cache: disk                # decoded .npy next to images; avoids PNG decode each epoch (RAM too small for 'ram')
+  plots: true

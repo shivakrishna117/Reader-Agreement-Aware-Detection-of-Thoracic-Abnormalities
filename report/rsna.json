@@ -1,0 +1,1286 @@
+{
+ "harmonisation": "VinBig classes 4,6,7 -> one opacity class; RSNA Lung Opacity boxes",
+ "rsna_sample": {
+  "n_images": 4000,
+  "n_boxes": 1480,
+  "positive_images": 936,
+  "categories": {
+   "No Lung Opacity / Not Normal": 1721,
+   "Normal": 1343,
+   "Lung Opacity": 936
+  },
+  "mean_grey_p5_p50_p95": [
+   96.6,
+   120.0,
+   165.7
+  ],
+  "sd_grey_p5_p50_p95": [
+   38.4,
+   59.6,
+   73.5
+  ],
+  "views": {
+   "PA": 2211,
+   "AP": 1789
+  },
+  "views_by_category": {
+   "AP": {
+    "Lung Opacity": 717,
+    "No Lung Opacity / Not Normal": 844,
+    "Normal": 228
+   },
+   "PA": {
+    "Lung Opacity": 219,
+    "No Lung Opacity / Not Normal": 877,
+    "Normal": 1115
+   }
+  }
+ },
+ "vinbig_test_harmonised": {
+  "n_images": 1500,
+  "n_boxes": 275,
+  "positive_images": 164
+ },
+ "models": {
+  "baseline_s42": {
+   "vinbig_test": {
+    "mAP50": 0.36419509272783435,
+    "mAP50_CI95": [
+     0.3059,
+     0.4269
+    ],
+    "mAP40": 0.40783048890665863,
+    "image_AUC": 0.9562171388929458,
+    "image_AUC_normal_vs_opacity": 0.9756471468016567,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.22181818181818183,
+    "precision_at_thr": 0.6853932584269663,
+    "threshold": 0.18,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.20570669430729946,
+    "mAP50_CI95": [
+     0.1839,
+     0.2312
+    ],
+    "mAP40": 0.2785454137383033,
+    "image_AUC": 0.8349894208453281,
+    "image_AUC_normal_vs_opacity": 0.9742058378041252,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.39864864864864863,
+    "precision_at_thr": 0.2751865671641791,
+    "threshold": 0.18,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.67,
+     "No Lung Opacity / Not Normal": 0.517,
+     "Normal": 0.015
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.704,
+     "No Lung Opacity / Not Normal": 0.333,
+     "Normal": 0.012
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9489,
+     "PA": 0.9543,
+     "mean": 0.9516
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.593,
+     "PA": 0.216
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.066,
+     "PA": 0.004
+    }
+   }
+  },
+  "baseline_s43": {
+   "vinbig_test": {
+    "mAP50": 0.33555783878257656,
+    "mAP50_CI95": [
+     0.2787,
+     0.3976
+    ],
+    "mAP40": 0.39774053934564657,
+    "image_AUC": 0.9573216372133782,
+    "image_AUC_normal_vs_opacity": 0.9764841233317993,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.2290909090909091,
+    "precision_at_thr": 0.5675675675675675,
+    "threshold": 0.18,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.2023885191986872,
+    "mAP50_CI95": [
+     0.1835,
+     0.2294
+    ],
+    "mAP40": 0.2752214228970184,
+    "image_AUC": 0.8346041220347683,
+    "image_AUC_normal_vs_opacity": 0.9743370977082816,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.3864864864864865,
+    "precision_at_thr": 0.2837301587301587,
+    "threshold": 0.18,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.594,
+     "No Lung Opacity / Not Normal": 0.492,
+     "Normal": 0.019
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.702,
+     "No Lung Opacity / Not Normal": 0.336,
+     "Normal": 0.014
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9523,
+     "PA": 0.9583,
+     "mean": 0.9553
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.536,
+     "PA": 0.212
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.066,
+     "PA": 0.009
+    }
+   }
+  },
+  "baseline_s44": {
+   "vinbig_test": {
+    "mAP50": 0.35220804702358827,
+    "mAP50_CI95": [
+     0.292,
+     0.4237
+    ],
+    "mAP40": 0.430047463622689,
+    "image_AUC": 0.9439033518329195,
+    "image_AUC_normal_vs_opacity": 0.9640847906120571,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.32,
+    "precision_at_thr": 0.5751633986928104,
+    "threshold": 0.14,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.19203028590083604,
+    "mAP50_CI95": [
+     0.1702,
+     0.2118
+    ],
+    "mAP40": 0.26176970518039194,
+    "image_AUC": 0.8359439507040682,
+    "image_AUC_normal_vs_opacity": 0.9774598901553481,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.46959459459459457,
+    "precision_at_thr": 0.2332997650218194,
+    "threshold": 0.14,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 1.073,
+     "No Lung Opacity / Not Normal": 0.718,
+     "Normal": 0.013
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.783,
+     "No Lung Opacity / Not Normal": 0.396,
+     "Normal": 0.01
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9627,
+     "PA": 0.9586,
+     "mean": 0.9607
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.908,
+     "PA": 0.287
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.044,
+     "PA": 0.007
+    }
+   }
+  },
+  "soft_s42": {
+   "vinbig_test": {
+    "mAP50": 0.32817817011142697,
+    "mAP50_CI95": [
+     0.2681,
+     0.391
+    ],
+    "mAP40": 0.40866108772156756,
+    "image_AUC": 0.94166240689353,
+    "image_AUC_normal_vs_opacity": 0.958467556373677,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.22545454545454546,
+    "precision_at_thr": 0.5794392523364486,
+    "threshold": 0.08,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.21855729104895627,
+    "mAP50_CI95": [
+     0.1956,
+     0.2406
+    ],
+    "mAP40": 0.29172233063321906,
+    "image_AUC": 0.8385847294749057,
+    "image_AUC_normal_vs_opacity": 0.9704211772342822,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.39797297297297296,
+    "precision_at_thr": 0.27472014925373134,
+    "threshold": 0.08,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.716,
+     "No Lung Opacity / Not Normal": 0.494,
+     "Normal": 0.015
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.709,
+     "No Lung Opacity / Not Normal": 0.332,
+     "Normal": 0.012
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9531,
+     "PA": 0.9456,
+     "mean": 0.9493
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.607,
+     "PA": 0.205
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.057,
+     "PA": 0.006
+    }
+   }
+  },
+  "soft_s43": {
+   "vinbig_test": {
+    "mAP50": 0.33748519312568864,
+    "mAP50_CI95": [
+     0.276,
+     0.4004
+    ],
+    "mAP40": 0.3925202200650396,
+    "image_AUC": 0.9430635679859792,
+    "image_AUC_normal_vs_opacity": 0.9631270133456051,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.21818181818181817,
+    "precision_at_thr": 0.625,
+    "threshold": 0.09,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.20949617995941658,
+    "mAP50_CI95": [
+     0.1899,
+     0.2343
+    ],
+    "mAP40": 0.29485651153724707,
+    "image_AUC": 0.8445378576130861,
+    "image_AUC_normal_vs_opacity": 0.9742002692021307,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.39054054054054055,
+    "precision_at_thr": 0.28943415122684024,
+    "threshold": 0.09,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.659,
+     "No Lung Opacity / Not Normal": 0.446,
+     "Normal": 0.011
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.704,
+     "No Lung Opacity / Not Normal": 0.31,
+     "Normal": 0.009
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.958,
+     "PA": 0.9493,
+     "mean": 0.9536
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.55,
+     "PA": 0.188
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.044,
+     "PA": 0.004
+    }
+   }
+  },
+  "wbf640_s42": {
+   "vinbig_test": {
+    "mAP50": 0.3396539109735331,
+    "mAP50_CI95": [
+     0.2857,
+     0.3976
+    ],
+    "mAP40": 0.37674080233961615,
+    "image_AUC": 0.9493665108806777,
+    "image_AUC_normal_vs_opacity": 0.9706224114127934,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.2909090909090909,
+    "precision_at_thr": 0.6060606060606061,
+    "threshold": 0.13,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.21090819249333745,
+    "mAP50_CI95": [
+     0.1912,
+     0.236
+    ],
+    "mAP40": 0.2855089305499309,
+    "image_AUC": 0.8378130857936668,
+    "image_AUC_normal_vs_opacity": 0.9758624968974932,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.45337837837837835,
+    "precision_at_thr": 0.23921568627450981,
+    "threshold": 0.13,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.973,
+     "No Lung Opacity / Not Normal": 0.679,
+     "Normal": 0.018
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.768,
+     "No Lung Opacity / Not Normal": 0.414,
+     "Normal": 0.013
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9589,
+     "PA": 0.9557,
+     "mean": 0.9573
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.795,
+     "PA": 0.308
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.07,
+     "PA": 0.007
+    }
+   }
+  },
+  "wbf_p2_b6_s42": {
+   "vinbig_test": {
+    "mAP50": 0.3258384041272922,
+    "mAP50_CI95": [
+     0.2673,
+     0.3887
+    ],
+    "mAP40": 0.3816371089818354,
+    "image_AUC": 0.9398869943040747,
+    "image_AUC_normal_vs_opacity": 0.9597445927289462,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.24363636363636362,
+    "precision_at_thr": 0.6261682242990654,
+    "threshold": 0.13,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.2027970020517474,
+    "mAP50_CI95": [
+     0.1814,
+     0.2275
+    ],
+    "mAP40": 0.2699613843095787,
+    "image_AUC": 0.8306930775925554,
+    "image_AUC_normal_vs_opacity": 0.9690966454741585,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.37635135135135134,
+    "precision_at_thr": 0.26791726791726794,
+    "threshold": 0.13,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.641,
+     "No Lung Opacity / Not Normal": 0.509,
+     "Normal": 0.016
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.686,
+     "No Lung Opacity / Not Normal": 0.339,
+     "Normal": 0.013
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9498,
+     "PA": 0.9421,
+     "mean": 0.946
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.525,
+     "PA": 0.252
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.044,
+     "PA": 0.011
+    }
+   }
+  },
+  "wbf_quality_s42": {
+   "vinbig_test": {
+    "mAP50": 0.3493085130572318,
+    "mAP50_CI95": [
+     0.2879,
+     0.4115
+    ],
+    "mAP40": 0.41355842809655396,
+    "image_AUC": 0.9433921790565211,
+    "image_AUC_normal_vs_opacity": 0.9657098481362172,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.26181818181818184,
+    "precision_at_thr": 0.576,
+    "threshold": 0.13,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.20054729481306655,
+    "mAP50_CI95": [
+     0.1798,
+     0.226
+    ],
+    "mAP40": 0.28025794566371853,
+    "image_AUC": 0.828297948606369,
+    "image_AUC_normal_vs_opacity": 0.9724513304185679,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.36486486486486486,
+    "precision_at_thr": 0.27621483375959077,
+    "threshold": 0.13,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.593,
+     "No Lung Opacity / Not Normal": 0.482,
+     "Normal": 0.01
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.666,
+     "No Lung Opacity / Not Normal": 0.325,
+     "Normal": 0.009
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9572,
+     "PA": 0.948,
+     "mean": 0.9526
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.495,
+     "PA": 0.232
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.031,
+     "PA": 0.005
+    }
+   }
+  },
+  "wbf_quality_s43": {
+   "vinbig_test": {
+    "mAP50": 0.3093929007050677,
+    "mAP50_CI95": [
+     0.2517,
+     0.3728
+    ],
+    "mAP40": 0.3747848161080107,
+    "image_AUC": 0.9470205929604206,
+    "image_AUC_normal_vs_opacity": 0.9694172802577082,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.22545454545454546,
+    "precision_at_thr": 0.6326530612244898,
+    "threshold": 0.17,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.22203829882777557,
+    "mAP50_CI95": [
+     0.1988,
+     0.2484
+    ],
+    "mAP40": 0.29227012141186914,
+    "image_AUC": 0.8361379948561737,
+    "image_AUC_normal_vs_opacity": 0.9733987882722059,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.3493243243243243,
+    "precision_at_thr": 0.29988399071925753,
+    "threshold": 0.17,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.515,
+     "No Lung Opacity / Not Normal": 0.405,
+     "Normal": 0.012
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.663,
+     "No Lung Opacity / Not Normal": 0.303,
+     "Normal": 0.011
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9534,
+     "PA": 0.9522,
+     "mean": 0.9528
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.436,
+     "PA": 0.188
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.044,
+     "PA": 0.005
+    }
+   }
+  },
+  "wbf_rfs_s42": {
+   "vinbig_test": {
+    "mAP50": 0.32893588570323706,
+    "mAP50_CI95": [
+     0.2717,
+     0.3945
+    ],
+    "mAP40": 0.38116962884672556,
+    "image_AUC": 0.9468608514677961,
+    "image_AUC_normal_vs_opacity": 0.9653790842153704,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.2909090909090909,
+    "precision_at_thr": 0.5594405594405595,
+    "threshold": 0.13,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.182200095400475,
+    "mAP50_CI95": [
+     0.165,
+     0.205
+    ],
+    "mAP40": 0.2634169522989962,
+    "image_AUC": 0.8353201501863382,
+    "image_AUC_normal_vs_opacity": 0.9736883555759207,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.4486486486486487,
+    "precision_at_thr": 0.21302534488290023,
+    "threshold": 0.13,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 1.116,
+     "No Lung Opacity / Not Normal": 0.78,
+     "Normal": 0.028
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.794,
+     "No Lung Opacity / Not Normal": 0.431,
+     "Normal": 0.024
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9581,
+     "PA": 0.9497,
+     "mean": 0.9539
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.974,
+     "PA": 0.309
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.079,
+     "PA": 0.018
+    }
+   }
+  },
+  "wbf_s42": {
+   "vinbig_test": {
+    "mAP50": 0.3360697396796207,
+    "mAP50_CI95": [
+     0.2766,
+     0.4026
+    ],
+    "mAP40": 0.4019729334203216,
+    "image_AUC": 0.9437573024682343,
+    "image_AUC_normal_vs_opacity": 0.9627761159687068,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.2690909090909091,
+    "precision_at_thr": 0.5481481481481482,
+    "threshold": 0.13,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.2192298707646689,
+    "mAP50_CI95": [
+     0.1972,
+     0.2434
+    ],
+    "mAP40": 0.2975341824606016,
+    "image_AUC": 0.8338476462252572,
+    "image_AUC_normal_vs_opacity": 0.9728037433733636,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.4209459459459459,
+    "precision_at_thr": 0.25861353258613534,
+    "threshold": 0.13,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.729,
+     "No Lung Opacity / Not Normal": 0.618,
+     "Normal": 0.02
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.732,
+     "No Lung Opacity / Not Normal": 0.399,
+     "Normal": 0.018
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9524,
+     "PA": 0.9492,
+     "mean": 0.9508
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.674,
+     "PA": 0.256
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.07,
+     "PA": 0.01
+    }
+   }
+  },
+  "wbf_s43": {
+   "vinbig_test": {
+    "mAP50": 0.38292006069507123,
+    "mAP50_CI95": [
+     0.3213,
+     0.4407
+    ],
+    "mAP40": 0.42231720639112585,
+    "image_AUC": 0.9523011903023222,
+    "image_AUC_normal_vs_opacity": 0.972394155545329,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.3090909090909091,
+    "precision_at_thr": 0.5592105263157895,
+    "threshold": 0.13,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.2186221090861501,
+    "mAP50_CI95": [
+     0.1953,
+     0.2427
+    ],
+    "mAP40": 0.2956366223257129,
+    "image_AUC": 0.8364668064202986,
+    "image_AUC_normal_vs_opacity": 0.9704971488757788,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.43783783783783786,
+    "precision_at_thr": 0.24648155192088247,
+    "threshold": 0.13,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.856,
+     "No Lung Opacity / Not Normal": 0.662,
+     "Normal": 0.019
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.736,
+     "No Lung Opacity / Not Normal": 0.399,
+     "Normal": 0.016
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9597,
+     "PA": 0.9465,
+     "mean": 0.9531
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.7,
+     "PA": 0.323
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.053,
+     "PA": 0.013
+    }
+   }
+  },
+  "wbf_s44": {
+   "vinbig_test": {
+    "mAP50": 0.3760418775912894,
+    "mAP50_CI95": [
+     0.3146,
+     0.4355
+    ],
+    "mAP40": 0.4402406215453961,
+    "image_AUC": 0.9501104498320432,
+    "image_AUC_normal_vs_opacity": 0.9710480901978831,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.2872727272727273,
+    "precision_at_thr": 0.5851851851851851,
+    "threshold": 0.14,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.19684833629195475,
+    "mAP50_CI95": [
+     0.1779,
+     0.2215
+    ],
+    "mAP40": 0.2750875216556774,
+    "image_AUC": 0.8328885834393341,
+    "image_AUC_normal_vs_opacity": 0.9753808128249677,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.41283783783783784,
+    "precision_at_thr": 0.2708333333333333,
+    "threshold": 0.14,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.671,
+     "No Lung Opacity / Not Normal": 0.578,
+     "Normal": 0.01
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.728,
+     "No Lung Opacity / Not Normal": 0.378,
+     "Normal": 0.009
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9539,
+     "PA": 0.957,
+     "mean": 0.9554
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.603,
+     "PA": 0.252
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.044,
+     "PA": 0.004
+    }
+   }
+  },
+  "ens_quality2": {
+   "vinbig_test": {
+    "mAP50": 0.3605167147337343,
+    "mAP50_CI95": [
+     0.2972,
+     0.4268
+    ],
+    "mAP40": 0.4297966503205068,
+    "image_AUC": 0.9497864028041478,
+    "image_AUC_normal_vs_opacity": 0.9727680625862862,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.28,
+    "precision_at_thr": 0.6581196581196581,
+    "threshold": 0.19,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.22072398465518267,
+    "mAP50_CI95": [
+     0.1977,
+     0.2458
+    ],
+    "mAP40": 0.296332110804255,
+    "image_AUC": 0.8324051293209257,
+    "image_AUC_normal_vs_opacity": 0.9748712857424696,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.3547297297297297,
+    "precision_at_thr": 0.30683810637054354,
+    "threshold": 0.19,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.487,
+     "No Lung Opacity / Not Normal": 0.412,
+     "Normal": 0.01
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.654,
+     "No Lung Opacity / Not Normal": 0.3,
+     "Normal": 0.009
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.959,
+     "PA": 0.9537,
+     "mean": 0.9564
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.414,
+     "PA": 0.198
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.035,
+     "PA": 0.004
+    }
+   }
+  },
+  "ens_wbf3": {
+   "vinbig_test": {
+    "mAP50": 0.4085124762484885,
+    "mAP50_CI95": [
+     0.34,
+     0.4721
+    ],
+    "mAP40": 0.4614407798571725,
+    "image_AUC": 0.9588368993719877,
+    "image_AUC_normal_vs_opacity": 0.9792797975149563,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.2909090909090909,
+    "precision_at_thr": 0.6504065040650406,
+    "threshold": 0.19,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.23257188972110565,
+    "mAP50_CI95": [
+     0.2072,
+     0.2579
+    ],
+    "mAP40": 0.30872018725533584,
+    "image_AUC": 0.8404322459887081,
+    "image_AUC_normal_vs_opacity": 0.9763676486498527,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.4155405405405405,
+    "precision_at_thr": 0.2852504638218924,
+    "threshold": 0.19,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.627,
+     "No Lung Opacity / Not Normal": 0.537,
+     "Normal": 0.017
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.713,
+     "No Lung Opacity / Not Normal": 0.359,
+     "Normal": 0.014
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9613,
+     "PA": 0.9572,
+     "mean": 0.9593
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.549,
+     "PA": 0.249
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.053,
+     "PA": 0.01
+    }
+   }
+  },
+  "ens_all13": {
+   "vinbig_test": {
+    "mAP50": 0.4063873968320819,
+    "mAP50_CI95": [
+     0.3435,
+     0.4736
+    ],
+    "mAP40": 0.4651560977063053,
+    "image_AUC": 0.9603749817438294,
+    "image_AUC_normal_vs_opacity": 0.9799930971007823,
+    "n_normal": 1060,
+    "n_positive": 164,
+    "recall_at_thr": 0.29454545454545455,
+    "precision_at_thr": 0.6694214876033058,
+    "threshold": 0.18,
+    "n_images": 1500,
+    "n_gt": 275
+   },
+   "rsna": {
+    "mAP50": 0.257308112723086,
+    "mAP50_CI95": [
+     0.232,
+     0.2879
+    ],
+    "mAP40": 0.33686554893041154,
+    "image_AUC": 0.8452687049496775,
+    "image_AUC_normal_vs_opacity": 0.9777995748770134,
+    "n_normal": 1343,
+    "n_positive": 936,
+    "recall_at_thr": 0.4445945945945946,
+    "precision_at_thr": 0.30350553505535055,
+    "threshold": 0.18,
+    "n_images": 4000,
+    "n_gt": 1480,
+    "fp_per_image_by_category": {
+     "Lung Opacity": 0.616,
+     "No Lung Opacity / Not Normal": 0.526,
+     "Normal": 0.012
+    },
+    "images_flagged_by_category": {
+     "Lung Opacity": 0.734,
+     "No Lung Opacity / Not Normal": 0.351,
+     "Normal": 0.01
+    },
+    "image_AUC_normal_vs_opacity_within_view": {
+     "AP": 0.9604,
+     "PA": 0.9617,
+     "mean": 0.961
+    },
+    "image_AUC_view_alone": 0.7981,
+    "fp_per_image_by_view": {
+     "AP": 0.554,
+     "PA": 0.229
+    },
+    "fp_per_image_by_view_normal_only": {
+     "AP": 0.039,
+     "PA": 0.006
+    }
+   }
+  }
+ },
+ "paired_rsna_mAP50": {
+  "ens_all13 vs best single (wbf_quality_s43)": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_quality_s43"
+   ],
+   "diff": 0.0353,
+   "CI95": [
+    0.0217,
+    0.0514
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_all13 vs WBF (mean of seeds)": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_s42",
+    "wbf_s43",
+    "wbf_s44"
+   ],
+   "diff": 0.0457,
+   "CI95": [
+    0.0354,
+    0.0584
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_wbf3 vs WBF (mean of seeds)": {
+   "a": [
+    "ens_wbf3"
+   ],
+   "b": [
+    "wbf_s42",
+    "wbf_s43",
+    "wbf_s44"
+   ],
+   "diff": 0.021,
+   "CI95": [
+    0.0096,
+    0.0297
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_quality2 vs quality aug. (mean of seeds)": {
+   "a": [
+    "ens_quality2"
+   ],
+   "b": [
+    "wbf_quality_s42",
+    "wbf_quality_s43"
+   ],
+   "diff": 0.0094,
+   "CI95": [
+    0.0002,
+    0.0186
+   ],
+   "p_two_sided": 0.046
+  },
+  "quality aug. vs WBF (seed means)": {
+   "a": [
+    "wbf_quality_s42",
+    "wbf_quality_s43"
+   ],
+   "b": [
+    "wbf_s42",
+    "wbf_s43",
+    "wbf_s44"
+   ],
+   "diff": -0.0003,
+   "CI95": [
+    -0.0117,
+    0.0118
+   ],
+   "p_two_sided": 0.976
+  },
+  "WBF vs raw (seed means)": {
+   "a": [
+    "wbf_s42",
+    "wbf_s43",
+    "wbf_s44"
+   ],
+   "b": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "diff": 0.0115,
+   "CI95": [
+    0.0023,
+    0.0209
+   ],
+   "p_two_sided": 0.016
+  },
+  "ens_all13 vs wbf_s42": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_s42"
+   ],
+   "diff": 0.0381,
+   "CI95": [
+    0.0226,
+    0.0547
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_all13 vs wbf_s43": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_s43"
+   ],
+   "diff": 0.0387,
+   "CI95": [
+    0.0263,
+    0.0554
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_all13 vs wbf_s44": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_s44"
+   ],
+   "diff": 0.0605,
+   "CI95": [
+    0.0462,
+    0.074
+   ],
+   "p_two_sided": 0.0
+  }
+ },
+ "paired_vinbig_mAP50": {
+  "ens_all13 vs best single (wbf_quality_s43)": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_quality_s43"
+   ],
+   "diff": 0.097,
+   "CI95": [
+    0.0586,
+    0.1344
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_all13 vs WBF (mean of seeds)": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_s42",
+    "wbf_s43",
+    "wbf_s44"
+   ],
+   "diff": 0.0414,
+   "CI95": [
+    0.015,
+    0.0669
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_wbf3 vs WBF (mean of seeds)": {
+   "a": [
+    "ens_wbf3"
+   ],
+   "b": [
+    "wbf_s42",
+    "wbf_s43",
+    "wbf_s44"
+   ],
+   "diff": 0.0435,
+   "CI95": [
+    0.0238,
+    0.0593
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_quality2 vs quality aug. (mean of seeds)": {
+   "a": [
+    "ens_quality2"
+   ],
+   "b": [
+    "wbf_quality_s42",
+    "wbf_quality_s43"
+   ],
+   "diff": 0.0312,
+   "CI95": [
+    0.0073,
+    0.0508
+   ],
+   "p_two_sided": 0.012
+  },
+  "quality aug. vs WBF (seed means)": {
+   "a": [
+    "wbf_quality_s42",
+    "wbf_quality_s43"
+   ],
+   "b": [
+    "wbf_s42",
+    "wbf_s43",
+    "wbf_s44"
+   ],
+   "diff": -0.0357,
+   "CI95": [
+    -0.0639,
+    -0.0061
+   ],
+   "p_two_sided": 0.018
+  },
+  "WBF vs raw (seed means)": {
+   "a": [
+    "wbf_s42",
+    "wbf_s43",
+    "wbf_s44"
+   ],
+   "b": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "diff": 0.0144,
+   "CI95": [
+    -0.0122,
+    0.0385
+   ],
+   "p_two_sided": 0.302
+  },
+  "ens_all13 vs wbf_s42": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_s42"
+   ],
+   "diff": 0.0703,
+   "CI95": [
+    0.0286,
+    0.1051
+   ],
+   "p_two_sided": 0.0
+  },
+  "ens_all13 vs wbf_s43": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_s43"
+   ],
+   "diff": 0.0235,
+   "CI95": [
+    -0.0083,
+    0.0568
+   ],
+   "p_two_sided": 0.146
+  },
+  "ens_all13 vs wbf_s44": {
+   "a": [
+    "ens_all13"
+   ],
+   "b": [
+    "wbf_s44"
+   ],
+   "diff": 0.0303,
+   "CI95": [
+    -0.0003,
+    0.062
+   ],
+   "p_two_sided": 0.052
+  }
+ }
+}

@@ -1,0 +1,15 @@
+class_id,small,medium,large
+Aortic enlargement,0.0,12.4,87.6
+Atelectasis,0.0,6.1,93.9
+Calcification,19.0,47.0,34.1
+Cardiomegaly,0.0,0.0,100.0
+Consolidation,0.0,9.9,90.1
+ILD,0.2,1.4,98.4
+Infiltration,0.1,11.1,88.8
+Lung Opacity,2.4,20.9,76.7
+Nodule/Mass,42.2,35.1,22.7
+Other lesion,10.8,25.4,63.8
+Pleural effusion,1.6,48.6,49.8
+Pleural thickening,3.2,74.2,22.6
+Pneumothorax,0.0,7.1,92.9
+Pulmonary fibrosis,4.6,41.3,54.2

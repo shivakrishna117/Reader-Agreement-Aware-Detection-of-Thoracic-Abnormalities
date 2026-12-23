@@ -1,0 +1,33 @@
+# Shared configuration for all phases. Paths are relative to the repo root.
+seed: 42
+
+data:
+  # Original competition annotations (per-reader boxes, original DICOM pixel coordinates)
+  annotations_csv: data/vinbigdata/train.csv
+  # Resized PNG dataset (images + original-size metadata)
+  image_dir: data/vinbigdata_png/train
+  meta_csv: data/vinbigdata_png/train_meta.csv   # columns: image_id, dim0 (orig H), dim1 (orig W)
+  image_size: 1024        # side length of the resized PNGs
+  image_ext: .png
+
+split:
+  val_frac: 0.10
+  test_frac: 0.10
+  out_csv: outputs/splits/split.csv
+
+audit:
+  out_dir: outputs/audit
+  n_vis_images: 36        # annotated images to visualise
+  match_iou: 0.4          # IoU at which two readers' boxes count as the same finding
+
+yolo:
+  root: data/yolo          # one sub-folder per target variant (raw, wbf, ...)
+  wbf_iou: 0.4             # same IoU used for reader matching in the audit
+
+train:
+  normal_images: 2000      # normal images sampled into train (all abnormal images are kept)
+
+# COCO size convention, applied at the 1024 px training resolution
+size_thresholds:
+  small: 1024     # area < 32^2
+  medium: 9216    # area < 96^2

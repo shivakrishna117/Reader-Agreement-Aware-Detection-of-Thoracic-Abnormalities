@@ -1,0 +1,23 @@
+# Exact versions used for all reported experiments (Python 3.11.9, Windows 11, RTX 5080 laptop GPU).
+# Install PyTorch first with CUDA 12.8 (required for RTX 50-series GPUs):
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+ultralytics==8.4.211
+pandas==3.1.1
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+opencv-python-headless==5.0.0.93
+pillow==13.0.0
+tqdm==4.70.1
+pyyaml==6.0.3
+pycocotools==2.0.11
+ensemble-boxes==1.0.10
+statsmodels==0.15.0
+kaggle==2.2.5
+six==1.17.0
+pydicom==3.0.2    # only for the RSNA external validation (scripts/rsna_eval.py)
+# Do NOT install albumentations: if present, Ultralytics silently adds its own default blur/CLAHE
+# augmentations to every run, which the reported runs did not have. Our image-quality augmentation is
+# implemented in src/extensions.py (QualityAug) instead.

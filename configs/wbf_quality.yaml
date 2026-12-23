@@ -1,0 +1,42 @@
+# Augmentation setting 2: hard WBF targets + image-quality augmentation (src/extensions.py QualityAug).
+# Compare with wbf_s42 (augmentation setting 1: geometric + brightness only). Motivated by the robustness test:
+# wbf_s42 test mAP50 0.354 -> 0.151 under blur sigma 2 and 0.005 under noise std 10.
+# Test conditions noise/blur/jpeg overlap these training degradations; gamma, contrast and down512 do not.
+variant: wbf                 # scripts/prepare_yolo.py --variant wbf
+quality_aug:
+  blur_p: 0.2
+  blur_sigma: [0.5, 2.0]        # px at 1024
+  noise_p: 0.3
+  noise_std: [2.0, 12.0]        # grey levels (0-255)
+  jpeg_p: 0.2
+  jpeg_quality: [30, 90]
+model: yolo11m.pt            # COCO-pretrained
+val_workers: 2               # cap for validation loader (Ultralytics default is 2x workers → RAM exhaustion)
+train_args:
+  imgsz: 1024                # nodules: 42% of boxes < 32^2 px at 1024; lower res loses them
+  epochs: 40
+  batch: 8
+  optimizer: AdamW
+  lr0: 0.001
+  lrf: 0.01                  # final LR = lr0 * lrf
+  cos_lr: true
+  warmup_epochs: 3
+  weight_decay: 0.0005
+  # Augmentation (grayscale radiographs, fixed orientation)
+  hsv_h: 0.0
+  hsv_s: 0.0
+  hsv_v: 0.3                 # exposure variation
+  degrees: 0.0
+  translate: 0.1
+  scale: 0.5
+  fliplr: 0.5
+  flipud: 0.0                # never upside-down in PA films
+  mosaic: 1.0
+  close_mosaic: 10           # last 10 epochs without mosaic
+  mixup: 0.0
+  patience: 15
+  workers: 6                 # 4 workers + PNG decode: GPU idle; 12 workers: out of RAM (~650 MB/worker on Windows)
+  amp: true
+  deterministic: true
+  cache: disk                # decoded .npy next to images; avoids PNG decode each epoch (RAM too small for 'ram')
+  plots: true

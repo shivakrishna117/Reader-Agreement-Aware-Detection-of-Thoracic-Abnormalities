@@ -1,0 +1,16 @@
+,train,val,test
+Aortic enlargement,2440,318,309
+Atelectasis,149,18,19
+Calcification,361,42,49
+Cardiomegaly,1847,218,235
+Consolidation,278,38,37
+ILD,309,40,37
+Infiltration,489,64,60
+Lung Opacity,1056,127,139
+Nodule/Mass,658,83,85
+Other lesion,903,102,129
+Pleural effusion,812,109,111
+Pleural thickening,1575,206,200
+Pneumothorax,77,9,10
+Pulmonary fibrosis,1293,170,154
+No finding,8485,1061,1060

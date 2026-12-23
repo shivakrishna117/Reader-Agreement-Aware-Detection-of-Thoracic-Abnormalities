@@ -1,0 +1,34 @@
+{
+  "no_finding": {
+    "images": 15000,
+    "all_readers_no_finding": 10606,
+    "all_readers_no_finding_%": 70.7,
+    "images_with_any_finding": 4394,
+    "images_where_some_reader_says_no_finding_but_another_disagrees": 0
+  },
+  "boxes": {
+    "degenerate_boxes_(w_or_h<1px)": 0,
+    "total_boxes": 36096
+  },
+  "boxes_per_image": {
+    "boxes_per_abnormal_image_mean": 8.21,
+    "boxes_per_abnormal_image_median": 7.0,
+    "boxes_per_abnormal_image_max": 57
+  },
+  "annotation_rows": 67914,
+  "readers": 17,
+  "top3_readers_share_of_images_%": 42.6,
+  "rarest_class": "Pneumothorax",
+  "rarest_class_boxes": 226,
+  "commonest_class": "Aortic enlargement",
+  "commonest_class_boxes": 7162,
+  "imbalance_ratio": 31.7,
+  "most_disputed_class": "Other lesion",
+  "least_disputed_class": "Cardiomegaly",
+  "classes_mostly_small_%": {
+    "Nodule/Mass": 42.2,
+    "Calcification": 19.0,
+    "Other lesion": 10.8
+  },
+  "images_visualised": 36
+}
